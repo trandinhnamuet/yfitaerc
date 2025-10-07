@@ -1,0 +1,27 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "product": "Sản phẩm",
+    "service": "Dịch vụ",
+    "pricing": "Bảng giá",
+    "contact": "Liên hệ",
+    "cta": "Bắt đầu ngay"
+  },
+  "banner": {
+    "title": "CÔNG TY CP CÔNG NGHỆ QUẢNG CÁO HOANG ANH",
+    "slogan": "Luôn hoạt động – Tăng trưởng nhanh Với tài khoản HOANG ANH AGENCY tin cậy!"
+  },
+  "footer": {
+    "description": "Chúng tôi kết nối các doanh nghiệp với các tài khoản quảng cáo cao cấp, sẵn sàng hoạt động để tăng cường nỗ lực quảng cáo kỹ thuật số của bạn. Nền tảng của chúng tôi cung cấp cho bạn quyền truy cập vào các tài khoản tuân thủ, độ tin cậy cao—để bạn có thể khởi chạy, mở rộng và tối ưu hóa các chiến dịch của mình mà không có những hạn chế hoặc chậm trễ thông thường.",
+    "aboutUs": "Về chúng tôi",
+    "ourServices": "Dịch vụ của chúng tôi",
+    "privacyPolicy": "Chính sách bảo mật",
+    "perks": "Ưu đãi",
+    "contactUs": "Liên hệ",
+    "companyName": "CÔNG TY CP CÔNG NGHỆ QUẢNG CÁO HOANG ANH",
+    "phone": "Số điện thoại",
+    "email": "Email",
+    "address": "Địa chỉ",
+    "rights": "Bảo lưu mọi quyền."
+  }
+}

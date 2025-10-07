@@ -1,26 +1,65 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+body {
+  min-height: 500vh;
+  background:
+    url('/background-startx.avif'),
+    url('/backgroud-end.avif'),
+    #fcfcfc;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: top center, bottom center, center;
+  background-size: 100% auto, 100% auto, cover;
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Slide down animations */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.animate-slide-down-1 {
+  animation: slideDown 0.8s ease-out 0.1s both;
+}
+
+.animate-slide-down-2 {
+  animation: slideDown 0.8s ease-out 0.3s both;
+}
+
+.animate-slide-down-3 {
+  animation: slideDown 0.8s ease-out 0.5s both;
+}
+
+.animate-slide-down-4 {
+  animation: slideDown 0.8s ease-out 0.7s both;
+}
+
+.animate-slide-down-5 {
+  animation: slideDown 0.8s ease-out 0.9s both;
+}
+
+.animate-slide-down-6 {
+  animation: slideDown 0.8s ease-out 1.1s both;
+}
+
+/* Partner logos scroll animation */
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll-left {
+  animation: scrollLeft 30s linear infinite;
 }

@@ -1,0 +1,27 @@
+{
+  "nav": {
+    "home": "Home",
+    "product": "Products",
+    "service": "Services",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "cta": "Get Started"
+  },
+  "banner": {
+    "title": "HOANG ANH TECHNOLOGY ADVERTISING JSC",
+    "slogan": "Always active – Fast growth with trusted HOANG ANH AGENCY account!"
+  },
+  "footer": {
+    "description": "We connect businesses with premium, ready-to-run ad accounts to supercharge your digital advertising efforts. Our platform gives you access to compliant, high-trust accounts—so you can launch, scale, and optimize your campaigns without the usual restrictions or delays. Whether you're an agency or a brand, we streamline your path to performance",
+    "aboutUs": "About Us",
+    "ourServices": "Our Services", 
+    "privacyPolicy": "Privacy Policy",
+    "perks": "Perks",
+    "contactUs": "Contact us",
+    "companyName": "HOANG ANH TECHNOLOGY ADVERTISING JSC",
+    "phone": "Phone number",
+    "email": "Email",
+    "address": "Address",
+    "rights": "All rights reserved."
+  }
+}
