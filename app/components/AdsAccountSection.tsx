@@ -118,7 +118,7 @@ function SlideShowColumn({ columnData }: { columnData: ColumnData }) {
   const slideWidth = 100 / extendedSlides.length;
 
   return (
-    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 min-h-[500px] flex flex-col shadow-xl relative overflow-hidden">
+    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 min-h-[500px] flex flex-col shadow-xl relative overflow-hidden mt-30">
       <h3 className="text-2xl font-bold text-black mb-6 text-center border-b border-black/20 pb-4">
         {columnData.title}
       </h3>
