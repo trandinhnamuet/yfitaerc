@@ -42,6 +42,10 @@ export default function ContactSection() {
       phoneNumber: formData.phoneNumber ? `'${formData.phoneNumber}` : '',
     };
 
+    // Store original data for email before resetting form
+    const originalEmail = formData.emailAddress;
+    const originalName = formData.fullName;
+
     // Optimistic UI: show success immediately
     toast.success(t('contact.successMessage'));
     setFormData({
@@ -65,6 +69,21 @@ export default function ContactSection() {
         const result = await response.json();
         if (!response.ok || result.status !== 'success') {
           toast.error(t('contact.errorMessage'));
+        } else {
+          // Send confirmation email after successful form submission
+          fetch('/api/send-confirmation', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              emailAddress: originalEmail,
+              fullName: originalName
+            }),
+          }).catch((emailError) => {
+            console.error('Email sending error:', emailError);
+            // Don't show error to user for email failure
+          });
         }
       })
       .catch((error) => {
@@ -206,10 +225,10 @@ export default function ContactSection() {
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                 >
                   <option value="">{t('contact.form.monthlySpendPlaceholder')}</option>
-                  <option value="0-50k">{t('contact.form.spend0to30k')}</option>
-                  <option value="50-100k">{t('contact.form.spend30to50k')}</option>
-                  <option value="100-300k">{t('contact.form.spend50to100k')}</option>
-                  <option value="300k+">{t('contact.form.spend100kPlus')}</option>
+                  <option value="0-50k mỗi tháng">{t('contact.form.spend0to30k')}</option>
+                  <option value="50-100k mỗi tháng">{t('contact.form.spend30to50k')}</option>
+                  <option value="100-300k mỗi tháng">{t('contact.form.spend50to100k')}</option>
+                  <option value="300k+ mỗi tháng">{t('contact.form.spend100kPlus')}</option>
                 </select>
               </div>
 
