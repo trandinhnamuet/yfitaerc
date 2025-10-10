@@ -11,6 +11,36 @@
     "title": "CÔNG TY CP CÔNG NGHỆ QUẢNG CÁO HOANG ANH",
     "slogan": "Luôn hoạt động – Tăng trưởng nhanh Với tài khoản HOANG ANH AGENCY tin cậy!"
   },
+  "contact": {
+    "title": "Liên hệ",
+    "description": "Cung cấp cho chúng tôi thông tin chi tiết về doanh nghiệp của bạn. Trò chuyện với chúng tôi trên WhatsApp hoặc điền vào biểu mẫu liên hệ và chúng tôi sẽ liên lạc lại với bạn.",
+    "chatWhatsApp": "Chat trên WhatsApp",
+    "chatTelegram": "Chat trên Telegram",
+    "form": {
+      "fullName": "Họ và tên",
+      "fullNamePlaceholder": "Nhập họ và tên của bạn",
+      "phoneNumber": "Số điện thoại",
+      "phoneNumberPlaceholder": "Nhập số điện thoại của bạn",
+      "emailAddress": "Địa chỉ email",
+      "emailAddressPlaceholder": "Nhập địa chỉ email của bạn",
+      "interest": "Bạn quan tâm đến gì?",
+      "interestPlaceholder": "Chọn loại tài khoản quảng cáo",
+      "facebookAds": "Tài khoản quảng cáo Facebook",
+      "tiktokAds": "Tài khoản quảng cáo TikTok",
+      "googleAds": "Tài khoản quảng cáo Google",
+      "monthlySpend": "Chi tiêu hàng tháng trung bình của bạn",
+      "monthlySpendPlaceholder": "Chọn mức chi tiêu hàng tháng",
+      "spend0to30k": "0 - 30K mỗi tháng",
+      "spend30to50k": "30 - 50K mỗi tháng",
+      "spend50to100k": "50 - 100K mỗi tháng",
+      "spend100kPlus": "+100K mỗi tháng",
+      "submit": "Bắt đầu ngay!",
+      "submitting": "Đang gửi..."
+    },
+    "successMessage": "Cảm ơn bạn! Chúng tôi sẽ liên hệ lại với bạn sớm nhất có thể.",
+    "errorMessage": "Có lỗi xảy ra. Vui lòng thử lại sau.",
+    "validationError": "Vui lòng điền đầy đủ các trường bắt buộc (*)"
+  },
   "footer": {
     "description": "Chúng tôi kết nối các doanh nghiệp với các tài khoản quảng cáo cao cấp, sẵn sàng hoạt động để tăng cường nỗ lực quảng cáo kỹ thuật số của bạn. Nền tảng của chúng tôi cung cấp cho bạn quyền truy cập vào các tài khoản tuân thủ, độ tin cậy cao—để bạn có thể khởi chạy, mở rộng và tối ưu hóa các chiến dịch của mình mà không có những hạn chế hoặc chậm trễ thông thường.",
     "aboutUs": "Về chúng tôi",

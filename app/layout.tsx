@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { inter } from "./fonts";
 import './globals.css';
+import { Toaster } from 'react-hot-toast';
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,6 +29,14 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} antialiased`}
       >
+        <Toaster
+          position="top-center"
+          toastOptions={{
+            style: { fontSize: 16, fontWeight: 600 },
+            success: { style: { background: '#22c55e', color: '#fff' } },
+            error: { style: { background: '#ef4444', color: '#fff' } },
+          }}
+        />
         {children}
       </body>
     </html>

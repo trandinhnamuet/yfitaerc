@@ -7,6 +7,7 @@ import BannerSection from "./components/BannerSection";
 import AccountIntroSection from "./components/AccountIntroSection";
 import AdsAccountSection from "./components/AdsAccountSection";
 import PartnerSection from "./components/PartnerSection";
+import ContactSection from "./components/ContactSection";
 import Footer from "./components/footer";
 import { useTranslation } from 'react-i18next';
 
@@ -32,6 +33,9 @@ export default function Home() {
         </div>
         <div className="animate-slide-down-3 relative z-10">
           <AccountIntroSection />
+        </div>
+        <div className="animate-slide-down-7 relative z-10">
+          <ContactSection />
         </div>
       </main>
       <div className="animate-slide-down-6 relative z-10">

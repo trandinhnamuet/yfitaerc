@@ -11,6 +11,36 @@
     "title": "HOANG ANH TECHNOLOGY ADVERTISING JSC",
     "slogan": "Always active – Fast growth with trusted HOANG ANH AGENCY account!"
   },
+  "contact": {
+    "title": "Contact",
+    "description": "Provide us with your business details. Chat with us on WhatsApp or fill in the contact form and we will get back to you.",
+    "chatWhatsApp": "Chat on WhatsApp",
+    "chatTelegram": "Chat on Telegram",
+    "form": {
+      "fullName": "Full name",
+      "fullNamePlaceholder": "Enter your full name",
+      "phoneNumber": "Phone number",
+      "phoneNumberPlaceholder": "Enter your phone number",
+      "emailAddress": "Email address",
+      "emailAddressPlaceholder": "Enter your email address",
+      "interest": "What are you interested in?",
+      "interestPlaceholder": "Select ad account type",
+      "facebookAds": "Facebook Ads Accounts",
+      "tiktokAds": "TikTok Ads Accounts",
+      "googleAds": "Google Ads Accounts",
+      "monthlySpend": "Your average monthly spend",
+      "monthlySpendPlaceholder": "Select monthly spending range",
+      "spend0to30k": "0 - 30K per month",
+      "spend30to50k": "30 - 50K per month",
+      "spend50to100k": "50 - 100K per month",
+      "spend100kPlus": "+100K per month",
+      "submit": "Let's get started!",
+      "submitting": "Submitting..."
+    },
+    "successMessage": "Thank you! We will get back to you as soon as possible.",
+    "errorMessage": "An error occurred. Please try again later.",
+    "validationError": "Please fill in all required fields (*)"
+  },
   "footer": {
     "description": "We connect businesses with premium, ready-to-run ad accounts to supercharge your digital advertising efforts. Our platform gives you access to compliant, high-trust accounts—so you can launch, scale, and optimize your campaigns without the usual restrictions or delays. Whether you're an agency or a brand, we streamline your path to performance",
     "aboutUs": "About Us",
