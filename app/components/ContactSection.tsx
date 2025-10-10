@@ -96,7 +96,7 @@ export default function ContactSection() {
   return (
     <>
       {/* Toast message at top of viewport using portal */}
-      <section className="py-16 bg-gradient-to-b from-gray-50 to-white">
+      <section className="py-16 bg-gradient-to-b from-gray-50 relative to-white">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left Column - Contact Info */}

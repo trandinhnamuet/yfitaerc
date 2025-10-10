@@ -6,7 +6,7 @@ interface AccountCardProps {
   title: string;
   description: string;
   imagePosition: 'left' | 'right';
-  gradientColors: string;
+  backgroundImage: string;
   iconType: string;
 }
 
@@ -44,14 +44,23 @@ const renderIcon = (iconType: string) => {
   }
 };
 
-const AccountCard = ({ icon, title, description, imagePosition, gradientColors, iconType }: AccountCardProps) => {
+const AccountCard = ({ icon, title, description, imagePosition, backgroundImage, iconType }: AccountCardProps) => {
   return (
-    <div className={`relative overflow-hidden rounded-3xl p-8 mb-12 shadow-2xl shadow-[0_8px_32px_0_rgba(0,0,0,0.12)] hover:shadow-[0_12px_48px_0_rgba(0,0,0,0.18)] transition-all duration-500 group ${gradientColors}`}>
+    <div 
+      className="relative overflow-hidden rounded-3xl p-8 mb-12 shadow-2xl shadow-[0_8px_32px_0_rgba(0,0,0,0.12)] hover:shadow-[0_12px_48px_0_rgba(0,0,0,0.18)] transition-all duration-500 group"
+      style={{
+        backgroundImage: `url('${backgroundImage}')`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat'
+      }}
+    >
+      {/* No overlay - show background as original */}
       
       <div className={`flex flex-col lg:flex-row items-center gap-8 relative z-10 ${imagePosition === 'right' ? 'lg:flex-row-reverse' : ''}`}>
         {/* Image Section */}
         <div className="flex-1 lg:max-w-md">
-          <div className="aspect-video bg-white/20 backdrop-blur-sm rounded-2xl border-2 border-white/30 flex items-center justify-center text-white/80 text-center p-6">
+          <div className="aspect-video bg-white/90 backdrop-blur-sm rounded-2xl border-2 border-gray-300 flex items-center justify-center text-gray-600 text-center p-6">
             <p className="text-lg font-medium">
               [Sẽ update ảnh với hiệu ứng sớm]
             </p>
@@ -59,21 +68,21 @@ const AccountCard = ({ icon, title, description, imagePosition, gradientColors, 
         </div>
 
         {/* Content Section */}
-        <div className="flex-1 text-white">
+        <div className="flex-1 text-black">
           {/* Icon */}
           <div className="mb-6">
-            <div className="w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center border border-white/30">
+            <div className="w-16 h-16 bg-white/90 backdrop-blur-sm rounded-2xl flex items-center justify-center border border-gray-200">
               {renderIcon(iconType)}
             </div>
           </div>
 
           {/* Title */}
-          <h3 className="text-3xl lg:text-4xl font-bold mb-6 leading-tight text-white">
+          <h3 className="text-3xl lg:text-4xl font-bold mb-6 leading-tight text-black">
             {title}
           </h3>
 
           {/* Description */}
-          <p className="text-lg lg:text-xl leading-relaxed mb-8 text-white/90">
+          <p className="text-lg lg:text-xl leading-relaxed mb-8 text-gray-800">
             {description}
           </p>
 
@@ -96,7 +105,7 @@ const accountData = [
     title: "TÀI KHOẢN FACEBOOK",
     description: "Tài Khoản Qc Facebook của chúng tôi được xây dựng dành riêng cho những nhà quảng cáo chuyên nghiệp, cần sự ổn định, khả năng mở rộng và hiệu quả. Từ những tài khoản đã xác minh, pre-warm sẵn đến hỗ trợ triển khai chiến dịch, chúng tôi cung cấp mọi thứ bạn cần để triển khai và mở rộng quảng cáo mà không bị gián đoạn. Cho dù bạn đang gặp khó khăn vì bị từ chối hay đang mở rộng quy mô mạnh mẽ, tài khoản chống cấm của chúng tôi sẽ giúp chiến dịch của bạn vận hành trơn tru 24/7.",
     imagePosition: 'left' as const,
-    gradientColors: "bg-gradient-to-br from-blue-400 via-purple-500 to-pink-500",
+    backgroundImage: "/home-account-card/1.avif",
     iconType: "facebook"
   },
   {
@@ -104,7 +113,7 @@ const accountData = [
     title: "TÀI KHOẢN TIKTOK",
     description: "Truy cập ngay vào Tài khoản QC TikTok chất lượng cao để scale. Tài khoản của chúng tôi đã được xác minh trước, tuân thủ đầy đủ quy định và lý tưởng cho các nhà quảng cáo muốn chạy các chiến dịch mạnh mẽ mà không bị gián đoạn. Cho dù bạn đang phải đối mặt với lệnh cấm, CPM cao hay phạm vi tiếp cận hạn chế, tài khoản agency của chúng tôi sẽ giúp bạn scale mạnh tay, giữ camp luôn on và tối đa hóa ROAS.",
     imagePosition: 'right' as const,
-    gradientColors: "bg-gradient-to-bl from-orange-400 via-red-500 to-purple-600",
+    backgroundImage: "/home-account-card/2.avif",
     iconType: "tiktok"
   },
   {
@@ -112,7 +121,7 @@ const accountData = [
     title: "TÀI KHOẢN GOOGLE",
     description: "Sở hữu ngay Tài khoản QC Google khỏe đã được phê duyệt trước, đã qua sử dụng và sẵn sàng mở rộng quy mô. Rất phù hợp cho anh em đang đau đầu vì suspended, limit chi tiêu hoặc bị bóp hạn mức trên acc mới. Với ADORRA, bạn sẽ có độ trust cao hơn, duyệt camp nhanh hơn và sự ổn định cần thiết để scale ngân sách lớn mà không bị vấp ngã giữa đường.",
     imagePosition: 'left' as const,
-    gradientColors: "bg-gradient-to-tr from-green-400 via-blue-500 to-indigo-600",
+    backgroundImage: "/home-account-card/3.avif",
     iconType: "google"
   },
   {
@@ -120,7 +129,7 @@ const accountData = [
     title: "PHẦN MỀM",
     description: "Chúng tôi cung cấp phần mềm tự động giúp bạn chủ động trong quá trình chạy, tối ưu hiệu suất làm việc",
     imagePosition: 'right' as const,
-    gradientColors: "bg-gradient-to-tl from-purple-500 via-pink-500 to-orange-400",
+    backgroundImage: "/home-account-card/4.avif",
     iconType: "software"
   }
 ];
@@ -139,7 +148,7 @@ export default function AccountIntroSection() {
             title={account.title}
             description={account.description}
             imagePosition={account.imagePosition}
-            gradientColors={account.gradientColors}
+            backgroundImage={account.backgroundImage}
             iconType={account.iconType}
           />
         ))}
