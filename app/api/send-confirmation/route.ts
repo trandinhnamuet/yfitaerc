@@ -35,7 +35,7 @@ export async function POST(request: NextRequest) {
     <body style="margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f5f5f5;">
         <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff;">
             <!-- Header -->
-            <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px 20px; text-align: center;">
+            <div style="background: linear-gradient(120deg, #fff 0%, #ffb199 10%, #ff6e7f 60%, #6a82fb 100%); padding: 40px 20px; text-align: center;">
                 <h1 style="color: #ffffff; margin: 0; font-size: 28px; font-weight: bold;">
                     🎉 Cảm ơn bạn đã liên hệ!
                 </h1>
@@ -46,13 +46,15 @@ export async function POST(request: NextRequest) {
 
             <!-- Content -->
             <div style="padding: 40px 30px;">
-                <div style="text-align: center; margin-bottom: 30px;">
-                    <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center;">
-                        <span style="color: white; font-size: 36px;">✓</span>
-                    </div>
-                </div>
 
-                <h2 style="color: #333333; text-align: center; margin-bottom: 20px; font-size: 24px;">
+                <div style="text-align: center; margin-bottom: 30px;">
+                  <div style="width:80px;height:80px;background:#22c55e;border-radius:50%;margin:0 auto 20px;display:flex">
+                    <u></u>
+                    <u></u>
+                    <u></u>
+                    <u></u>
+                  </div>
+                </div>                <h2 style="color: #333333; text-align: center; margin-bottom: 20px; font-size: 24px;">
                     Xin chào ${fullName}!
                 </h2>
 
