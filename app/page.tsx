@@ -7,9 +7,12 @@ import BannerSection from "./components/BannerSection";
 import AccountIntroSection from "./components/AccountIntroSection";
 import AdsAccountSection from "./components/AdsAccountSection";
 import PartnerSection from "./components/PartnerSection";
+import WhyChooseUsSection from "./components/WhyChooseUsSection";
 import ContactSection from "./components/ContactSection";
 import Footer from "./components/footer";
 import { useTranslation } from 'react-i18next';
+import ResultPartnerArchivedSection from "./components/ResultPartnerArchivedSection";
+import CallForActionSection from "./components/CallForActionSection";
 
 export default function Home() {
   const { t } = useTranslation();
@@ -21,7 +24,8 @@ export default function Home() {
       <main className="pt-20 relative z-10">
         <div className="animate-slide-down-2 relative z-20">
           <BannerSection 
-            bannerText={t('banner.title')}
+            bannerText1={t('banner.title1')}
+            bannerText2={t('banner.title2')}
             sloganText={t('banner.slogan')}
           />
         </div>
@@ -34,11 +38,23 @@ export default function Home() {
         <div className="animate-slide-down-3 relative z-10">
           <AccountIntroSection />
         </div>
+        <div className="animate-slide-down-6 relative z-10">
+          <WhyChooseUsSection />
+        </div>
+        {/* Workflow section */}
+        
+        <div className="animate-slide-down-7 relative z-10">
+          <ResultPartnerArchivedSection />
+        </div>
+        <div className="animate-slide-down-7 relative z-10">
+          <CallForActionSection />
+        </div>
         <div className="animate-slide-down-7 relative z-10">
           <ContactSection />
         </div>
       </main>
-      <div className="animate-slide-down-6 relative z-10">
+
+      <div className="animate-slide-down-8 relative z-10">
         <Footer />
       </div>
     </>
