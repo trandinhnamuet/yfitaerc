@@ -118,7 +118,7 @@ function SlideShowColumn({ columnData }: { columnData: ColumnData }) {
   const slideWidth = 100 / extendedSlides.length;
 
   return (
-  <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 min-h-[500px] flex flex-col shadow-xl relative overflow-hidden mt-30 w-full max-w-xl mx-auto">
+  <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 min-h-[500px] flex flex-col shadow-xl hover:shadow-[0_24px_80px_0_rgba(30,30,30,0.55)] relative overflow-hidden mt-30 w-full max-w-xl mx-auto transition-shadow duration-300">
       <h3 className="text-2xl font-bold text-black mb-6 text-center border-b border-black/20 pb-4">
         {columnData.title}
       </h3>
@@ -146,7 +146,7 @@ function SlideShowColumn({ columnData }: { columnData: ColumnData }) {
                   src={slide.image}
                   alt={slide.title}
                   fill
-                  className="object-cover transition-transform duration-300 ease-out group-hover:scale-105"
+                  className="object-cover transition-transform duration-300 ease-out group-hover:scale-125"
                 />
               </div>
               <h4 className="text-lg font-semibold text-black text-center">
