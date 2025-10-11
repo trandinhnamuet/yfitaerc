@@ -13,6 +13,7 @@ import Footer from "./components/footer";
 import { useTranslation } from 'react-i18next';
 import ResultPartnerArchivedSection from "./components/ResultPartnerArchivedSection";
 import CallForActionSection from "./components/CallForActionSection";
+import WorkflowSection from "./components/WorkflowSection";
 
 export default function Home() {
   const { t } = useTranslation();
@@ -43,6 +44,9 @@ export default function Home() {
         </div>
         {/* Workflow section */}
         
+        <div className="animate-slide-down-7 relative z-10">
+          <WorkflowSection />
+        </div>
         <div className="animate-slide-down-7 relative z-10">
           <ResultPartnerArchivedSection />
         </div>

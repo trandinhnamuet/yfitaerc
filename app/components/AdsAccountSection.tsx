@@ -118,7 +118,7 @@ function SlideShowColumn({ columnData }: { columnData: ColumnData }) {
   const slideWidth = 100 / extendedSlides.length;
 
   return (
-    <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 min-h-[500px] flex flex-col shadow-xl relative overflow-hidden mt-30">
+  <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 min-h-[500px] flex flex-col shadow-xl relative overflow-hidden mt-30 w-full max-w-xl mx-auto">
       <h3 className="text-2xl font-bold text-black mb-6 text-center border-b border-black/20 pb-4">
         {columnData.title}
       </h3>
@@ -208,9 +208,9 @@ function SlideShowColumn({ columnData }: { columnData: ColumnData }) {
 
 export default function AdsAccountSection() {
   return (
-    <section className="px-4">
+    <section className="px-4 py-12 md:py-20">
       <div className="container mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+  <div className="grid grid-cols-1 md:grid-cols-3 gap-20 mx-auto">
           {adsData.map((columnData, index) => (
             <SlideShowColumn key={index} columnData={columnData} />
           ))}
